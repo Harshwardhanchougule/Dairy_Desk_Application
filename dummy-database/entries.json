@@ -1,0 +1,22 @@
+[
+  {"id":"DE001","userId":"USR001","branchId":"BR_01","date":"2026-11-28","shift":"MORNING","transactionType":"MILK_SUPPLIED","quantity":42.5,"fat":4.8,"snf":8.7,"rate":62.4,"totalAmount":2652},
+  {"id":"DE002","userId":"USR001","branchId":"BR_01","date":"2026-11-28","shift":"EVENING","transactionType":"MILK_PURCHASED","quantity":8,"rate":66,"totalAmount":528},
+  {"id":"DE003","userId":"USR001","branchId":"BR_01","date":"2026-11-28","shift":"N/A","transactionType":"CATTLE_FEED_BAG","quantity":3,"rate":1250,"totalAmount":3750},
+  {"id":"DE004","userId":"USR002","branchId":"BR_01","date":"2026-11-28","shift":"MORNING","transactionType":"MILK_SUPPLIED","quantity":28.2,"fat":4.6,"snf":8.5,"rate":61.8,"totalAmount":1743},
+  {"id":"DE005","userId":"USR002","branchId":"BR_01","date":"2026-11-28","shift":"N/A","transactionType":"CATTLE_FEED_BAG","quantity":2,"rate":1250,"totalAmount":2500},
+  {"id":"DE006","userId":"USR003","branchId":"BR_02","date":"2026-11-28","shift":"MORNING","transactionType":"MILK_SUPPLIED","quantity":38.2,"fat":4.5,"snf":8.5,"rate":61.8,"totalAmount":2361},
+  {"id":"DE007","userId":"USR003","branchId":"BR_02","date":"2026-11-28","shift":"EVENING","transactionType":"MILK_PURCHASED","quantity":10,"rate":65,"totalAmount":650},
+  {"id":"DE008","userId":"USR004","branchId":"BR_02","date":"2026-11-28","shift":"EVENING","transactionType":"MILK_PURCHASED","quantity":7.5,"rate":65,"totalAmount":488},
+  {"id":"DE009","userId":"USR004","branchId":"BR_02","date":"2026-11-28","shift":"N/A","transactionType":"CATTLE_FEED_BAG","quantity":4,"rate":1200,"totalAmount":4800},
+  {"id":"DE010","userId":"USR005","branchId":"BR_03","date":"2026-11-28","shift":"EVENING","transactionType":"MILK_SUPPLIED","quantity":35.8,"fat":5.1,"snf":8.9,"rate":63.1,"totalAmount":2259},
+  {"id":"DE011","userId":"USR005","branchId":"BR_03","date":"2026-11-28","shift":"N/A","transactionType":"CATTLE_FEED_BAG","quantity":1,"rate":1250,"totalAmount":1250},
+  {"id":"DE012","userId":"USR006","branchId":"BR_03","date":"2026-11-28","shift":"MORNING","transactionType":"MILK_SUPPLIED","quantity":31.5,"fat":4.7,"snf":8.6,"rate":62.2,"totalAmount":1959},
+  {"id":"DE013","userId":"USR006","branchId":"BR_03","date":"2026-11-28","shift":"EVENING","transactionType":"MILK_PURCHASED","quantity":6,"rate":65,"totalAmount":390},
+  {"id":"DE014","userId":"USR007","branchId":"BR_04","date":"2026-11-28","shift":"MORNING","transactionType":"MILK_PURCHASED","quantity":12,"rate":64,"totalAmount":768},
+  {"id":"DE015","userId":"USR007","branchId":"BR_04","date":"2026-11-28","shift":"N/A","transactionType":"CATTLE_FEED_BAG","quantity":2,"rate":1250,"totalAmount":2500},
+  {"id":"DE016","userId":"USR008","branchId":"BR_04","date":"2026-11-28","shift":"EVENING","transactionType":"MILK_SUPPLIED","quantity":29.4,"fat":4.9,"snf":8.8,"rate":62.5,"totalAmount":1838},
+  {"id":"DE017","userId":"USR009","branchId":"BR_05","date":"2026-11-28","shift":"MORNING","transactionType":"MILK_SUPPLIED","quantity":33.1,"fat":4.7,"snf":8.6,"rate":61.5,"totalAmount":2036},
+  {"id":"DE018","userId":"USR009","branchId":"BR_05","date":"2026-11-28","shift":"EVENING","transactionType":"MILK_PURCHASED","quantity":9,"rate":65,"totalAmount":585},
+  {"id":"DE019","userId":"USR010","branchId":"BR_05","date":"2026-11-28","shift":"MORNING","transactionType":"MILK_PURCHASED","quantity":5.5,"rate":65,"totalAmount":358},
+  {"id":"DE020","userId":"USR010","branchId":"BR_05","date":"2026-11-28","shift":"N/A","transactionType":"CATTLE_FEED_BAG","quantity":3,"rate":1250,"totalAmount":3750}
+]

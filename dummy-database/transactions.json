@@ -1,0 +1,8 @@
+[
+  {"id":"T001","type":"Sale","party":"Ramesh Kumar","description":"Cattle Feed Premium - 2 Bags","date":"2026-11-28","amount":2500,"status":"Paid","module":"Products"},
+  {"id":"T002","type":"Payment","party":"Suresh Yadav","description":"Milk payment","date":"2026-11-28","amount":18000,"status":"Paid","module":"Milk"},
+  {"id":"T003","type":"Expense","party":"Saraswati Suppliers","description":"Electricity and plant expense","date":"2026-11-27","amount":8500,"status":"Paid","module":"Expense"},
+  {"id":"T004","type":"Sale","party":"Anita Devi","description":"Udder Care Lotion - 3 Bottles","date":"2026-11-27","amount":1050,"status":"Pending","module":"Products"},
+  {"id":"T005","type":"Payment","party":"Dinesh Singh","description":"Advance milk payment","date":"2026-11-26","amount":3200,"status":"Paid","module":"Milk"},
+  {"id":"T006","type":"Expense","party":"Agarwal Transport","description":"Milk transport fuel","date":"2026-11-26","amount":6200,"status":"Paid","module":"Expense"}
+]

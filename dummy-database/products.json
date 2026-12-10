@@ -1,0 +1,8 @@
+[
+  {"id":"P001","name":"Cattle Feed Premium","category":"Cattle Feed","unit":"Bag","price":1250,"stock":145,"reorder":30,"sold":86,"status":"In Stock"},
+  {"id":"P002","name":"Fodder Hay Bale","category":"Fodder","unit":"Bale","price":480,"stock":220,"reorder":50,"sold":64,"status":"In Stock"},
+  {"id":"P003","name":"Milk Booster Supplement","category":"Health Supplement","unit":"Packet","price":680,"stock":18,"reorder":25,"sold":42,"status":"Low Stock"},
+  {"id":"P004","name":"Udder Care Lotion","category":"Animal Medicine","unit":"Bottle","price":350,"stock":72,"reorder":20,"sold":31,"status":"In Stock"},
+  {"id":"P005","name":"Calcium + D3 Bolus","category":"Health Supplement","unit":"Strip","price":210,"stock":12,"reorder":20,"sold":58,"status":"Low Stock"},
+  {"id":"P006","name":"Dairy Disinfectant","category":"Farm Supplies","unit":"Litre","price":290,"stock":96,"reorder":25,"sold":27,"status":"In Stock"}
+]

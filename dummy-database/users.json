@@ -1,0 +1,18 @@
+[
+  {"id":"ADM001","name":"Main Admin","email":"admin@dairy.com","password":"admin123","role":"ADMIN","branchId":null,"status":"Active"},
+  {"id":"ADM002","name":"Ankalkhop Branch Manager","email":"ankalkhop@dairy.com","password":"sub123","role":"SUB_ADMIN","branchId":"BR_01","status":"Active"},
+  {"id":"ADM003","name":"Vitthalnagar Branch Manager","email":"vitthalnagar@dairy.com","password":"sub123","role":"SUB_ADMIN","branchId":"BR_02","status":"Active"},
+  {"id":"ADM004","name":"Santgaon Branch Manager","email":"santgaon@dairy.com","password":"sub123","role":"SUB_ADMIN","branchId":"BR_03","status":"Active"},
+  {"id":"ADM005","name":"Malibag Branch Manager","email":"malibag@dairy.com","password":"sub123","role":"SUB_ADMIN","branchId":"BR_04","status":"Active"},
+  {"id":"ADM006","name":"Chopdiwadi Branch Manager","email":"chopdiwadi@dairy.com","password":"sub123","role":"SUB_ADMIN","branchId":"BR_05","status":"Active"},
+  {"id":"USR001","name":"Ramesh Kumar","username":"user1@dairy.com","email":"user1@dairy.com","password":"user123","role":"USER","branchId":"BR_01","branch":"Ankalkhop","phone":"9876510001","userTypes":["MILK_SUPPLIER","MILK_BUYER","FEED_BUYER"],"status":"Active"},
+  {"id":"USR002","name":"Kavita Patil","username":"user2@dairy.com","email":"user2@dairy.com","password":"user123","role":"USER","branchId":"BR_01","branch":"Ankalkhop","phone":"9876510002","userTypes":["MILK_SUPPLIER","FEED_BUYER"],"status":"Active"},
+  {"id":"USR003","name":"Suresh Yadav","username":"user3@dairy.com","email":"user3@dairy.com","password":"user123","role":"USER","branchId":"BR_02","branch":"Vitthalnagar","phone":"9876510003","userTypes":["MILK_SUPPLIER","MILK_BUYER"],"status":"Active"},
+  {"id":"USR004","name":"Lata Jadhav","username":"user4@dairy.com","email":"user4@dairy.com","password":"user123","role":"USER","branchId":"BR_02","branch":"Vitthalnagar","phone":"9876510004","userTypes":["MILK_BUYER","FEED_BUYER"],"status":"Active"},
+  {"id":"USR005","name":"Dinesh Singh","username":"user5@dairy.com","email":"user5@dairy.com","password":"user123","role":"USER","branchId":"BR_03","branch":"Santgaon","phone":"9876510005","userTypes":["MILK_SUPPLIER","FEED_BUYER"],"status":"Active"},
+  {"id":"USR006","name":"Sunita More","username":"user6@dairy.com","email":"user6@dairy.com","password":"user123","role":"USER","branchId":"BR_03","branch":"Santgaon","phone":"9876510006","userTypes":["MILK_SUPPLIER","MILK_BUYER"],"status":"Active"},
+  {"id":"USR007","name":"Anita Devi","username":"user7@dairy.com","email":"user7@dairy.com","password":"user123","role":"USER","branchId":"BR_04","branch":"Malibag","phone":"9876510007","userTypes":["MILK_BUYER","FEED_BUYER"],"status":"Active"},
+  {"id":"USR008","name":"Vijay Pawar","username":"user8@dairy.com","email":"user8@dairy.com","password":"user123","role":"USER","branchId":"BR_04","branch":"Malibag","phone":"9876510008","userTypes":["MILK_SUPPLIER"],"status":"Active"},
+  {"id":"USR009","name":"Meena Pal","username":"user9@dairy.com","email":"user9@dairy.com","password":"user123","role":"USER","branchId":"BR_05","branch":"Chopdiwadi","phone":"9876510009","userTypes":["MILK_SUPPLIER","MILK_BUYER","FEED_BUYER"],"status":"Active"},
+  {"id":"USR010","name":"Ganesh Shinde","username":"user10@dairy.com","email":"user10@dairy.com","password":"user123","role":"USER","branchId":"BR_05","branch":"Chopdiwadi","phone":"9876510010","userTypes":["MILK_BUYER","FEED_BUYER"],"status":"Active"}
+]

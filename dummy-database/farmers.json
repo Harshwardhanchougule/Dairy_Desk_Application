@@ -1,0 +1,8 @@
+[
+  {"id":"F001","name":"Ramesh Kumar","phone":"9876512345","village":"Ankalkhop","branchId":"BR001","branch":"Ankalkhop","address":"Ankalkhop, Meerut","bank":"HDFC Bank","account":"•••• 4821","status":"Active","balance":12450,"joined":"2023-04-12","milkRate":62.4},
+  {"id":"F002","name":"Suresh Yadav","phone":"9876523456","village":"Vitthalnagar","branchId":"BR002","branch":"Vitthalnagar","address":"Vitthalnagar, Meerut","bank":"SBI","account":"•••• 7126","status":"Active","balance":8200,"joined":"2023-06-18","milkRate":61.8},
+  {"id":"F003","name":"Dinesh Singh","phone":"9876534567","village":"Santgaon","branchId":"BR003","branch":"Santgaon","address":"Santgaon, Meerut","bank":"Bank of Baroda","account":"•••• 2390","status":"Active","balance":-3200,"joined":"2022-11-05","milkRate":63.1},
+  {"id":"F004","name":"Anita Devi","phone":"9876545678","village":"Malibag","branchId":"BR004","branch":"Malibag","address":"Malibag, Meerut","bank":"PNB","account":"•••• 5694","status":"Active","balance":5600,"joined":"2024-01-22","milkRate":62.7},
+  {"id":"F005","name":"Vikram Chaudhary","phone":"9876556789","village":"Ankalkhop","branchId":"BR001","branch":"Ankalkhop","address":"Ankalkhop, Meerut","bank":"Union Bank","account":"•••• 1048","status":"Inactive","balance":0,"joined":"2023-09-14","milkRate":60.9},
+  {"id":"F006","name":"Meena Pal","phone":"9876567890","village":"Chopdiwadi","branchId":"BR005","branch":"Chopdiwadi","address":"Chopdiwadi, Meerut","bank":"Axis Bank","account":"•••• 8832","status":"Active","balance":7350,"joined":"2024-03-10","milkRate":61.5}
+]

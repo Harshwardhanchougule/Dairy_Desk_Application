@@ -1,0 +1,19 @@
+[
+  {"id":"M001","date":"2026-11-28","farmerId":"F001","farmer":"Ramesh Kumar","shift":"Morning","quantity":42.5,"fat":4.8,"snf":8.7,"rate":62.4,"amount":2652},
+  {"id":"M002","date":"2026-11-28","farmerId":"F002","farmer":"Suresh Yadav","shift":"Morning","quantity":38.2,"fat":4.5,"snf":8.5,"rate":61.8,"amount":2361},
+  {"id":"M003","date":"2026-11-28","farmerId":"F003","farmer":"Dinesh Singh","shift":"Evening","quantity":35.8,"fat":5.1,"snf":8.9,"rate":63.1,"amount":2259},
+  {"id":"M004","date":"2026-11-28","farmerId":"F004","farmer":"Anita Devi","shift":"Evening","quantity":29.6,"fat":4.7,"snf":8.6,"rate":62.7,"amount":1856},
+  {"id":"M005","date":"2026-11-27","farmerId":"F006","farmer":"Meena Pal","shift":"Morning","quantity":31.4,"fat":4.6,"snf":8.8,"rate":61.5,"amount":1931},
+  {"id":"M006","date":"2026-11-27","farmerId":"F001","farmer":"Ramesh Kumar","shift":"Evening","quantity":40.2,"fat":4.9,"snf":8.7,"rate":62.4,"amount":2508},
+  {"id":"M007","date":"2026-11-18","farmerId":"F001","farmer":"Ramesh Kumar","shift":"Morning","quantity":41.8,"fat":4.7,"snf":8.6,"rate":62.4,"amount":2608},
+  {"id":"M008","date":"2026-11-13","farmerId":"F002","farmer":"Suresh Yadav","shift":"Evening","quantity":36.4,"fat":4.6,"snf":8.5,"rate":61.8,"amount":2249},
+  {"id":"M009","date":"2026-10-29","farmerId":"F003","farmer":"Dinesh Singh","shift":"Morning","quantity":34.2,"fat":5.0,"snf":8.8,"rate":63.1,"amount":2158},
+  {"id":"M010","date":"2026-10-18","farmerId":"F004","farmer":"Anita Devi","shift":"Evening","quantity":28.8,"fat":4.8,"snf":8.7,"rate":62.7,"amount":1806},
+  {"id":"M011","date":"2026-09-30","farmerId":"F006","farmer":"Meena Pal","shift":"Morning","quantity":30.6,"fat":4.5,"snf":8.6,"rate":61.5,"amount":1882},
+  {"id":"M012","date":"2026-09-12","farmerId":"F002","farmer":"Suresh Yadav","shift":"Evening","quantity":37.5,"fat":4.7,"snf":8.6,"rate":61.8,"amount":2318},
+  {"id":"M013","date":"2026-08-29","farmerId":"F001","farmer":"Ramesh Kumar","shift":"Morning","quantity":43.1,"fat":4.8,"snf":8.7,"rate":62.4,"amount":2689},
+  {"id":"M014","date":"2026-08-15","farmerId":"F003","farmer":"Dinesh Singh","shift":"Evening","quantity":33.9,"fat":5.2,"snf":8.9,"rate":63.1,"amount":2139},
+  {"id":"M015","date":"2026-06-25","farmerId":"F004","farmer":"Anita Devi","shift":"Morning","quantity":27.8,"fat":4.6,"snf":8.5,"rate":62.7,"amount":1743},
+  {"id":"M016","date":"2026-05-18","farmerId":"F006","farmer":"Meena Pal","shift":"Evening","quantity":29.4,"fat":4.7,"snf":8.7,"rate":61.5,"amount":1808},
+  {"id":"M017","date":"2026-04-10","farmerId":"F002","farmer":"Suresh Yadav","shift":"Morning","quantity":38.6,"fat":4.5,"snf":8.5,"rate":61.8,"amount":2385}
+]
